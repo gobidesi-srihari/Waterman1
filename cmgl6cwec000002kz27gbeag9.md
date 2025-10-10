@@ -5,6 +5,7 @@ cuid: cmgl6cwec000002kz27gbeag9
 slug: git-commands
 cover: https://cdn.hashnode.com/res/hashnode/image/upload/v1760121261023/5562dc17-e58a-4930-81f7-2fc72d883e0c.png
 ogImage: https://cdn.hashnode.com/res/hashnode/image/upload/v1760121249074/dac8774e-5095-4df2-985b-2407cde81e60.png
+tags: md
 
 ---
 
