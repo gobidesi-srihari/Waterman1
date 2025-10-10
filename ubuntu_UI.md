@@ -3,8 +3,7 @@ title: "AWS remote machine UI access"
 datePublished: Fri Oct 10 2025 18:07:36 GMT+0000 (Coordinated Universal Time)
 cuid: cmgl5sqjs000202i989w82blw
 slug: aws-remote-machine-ui-access
-ogImage: [https://cdn.hashnode.com/res/hashnode/image/upload/v1760119643257/5fe3e06d-99c6-465f-bd49-fc41a61a1946.png
-tags: console-acess](https://helloindia.hashnode.dev/aws-remote-machine-ui-access)
+link: https://helloindia.hashnode.dev/aws-remote-machine-ui-access
 
 ---
 
